@@ -1,0 +1,16 @@
+{
+  "tracks": [
+    {
+      "id": "aurora",
+      "title": "Aurora",
+      "artist": "AMF",
+      "src": "https://cdn.example.com/audio/aurora.mp3",
+      "artwork": "https://cdn.example.com/art/aurora_512.webp",
+      "peaks": "https://cdn.example.com/peaks/aurora.json",
+      "duration": 213,
+      "tags": ["electronic", "ambient"]
+    }
+  ]
+}
+
+
